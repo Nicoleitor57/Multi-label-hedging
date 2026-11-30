@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.out
+*.log
+.DS_Store
+# salidas generadas
+runs_*/
+datos_*/
+logs_hedging*/
